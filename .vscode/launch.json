@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "BoothHub di Chrome", "request": "launch", "type": "dart", "program": "lib/main.dart", "deviceId": "chrome"},
+    {"name": "BoothHub di Edge", "request": "launch", "type": "dart", "program": "lib/main.dart", "deviceId": "edge"},
+    {"name": "BoothHub di HP atau emulator yang dipilih", "request": "launch", "type": "dart", "program": "lib/main.dart"}
+  ]
+}
